@@ -1,0 +1,9 @@
+nums=[5,2,9]
+nums.append(1)
+nums.insert(2,7)
+nums.remove(2)
+print(nums,len(nums))
+nums.sort()
+print(nums,nums[-1],nums[1:3])
+nums.extend([4,4])
+print(nums.count(4),nums.pop())

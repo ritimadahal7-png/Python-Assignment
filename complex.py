@@ -1,0 +1,6 @@
+print(type(7), type(7.0), type(3+4j))
+print(10 / 4, 10 // 4)
+print(0.1 + 0.2)
+print(round(0.1 + 0.2, 2))
+print(2 ** 100)
+print(abs(0.1 + 0.2 - 0.3) < 1e-9)  
