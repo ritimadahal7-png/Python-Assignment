@@ -1,0 +1,8 @@
+pack = float(input("Enter pack size in MB: "))
+daily = float(input("Enter daily data use in MB: "))
+days = int(pack // daily)
+left = round(pack % daily, 2)
+gb = round(pack / 1024, 2)
+print("Full days:", days)
+print("Remaining data:", left, "MB")
+print("Pack size:", gb, "GB")

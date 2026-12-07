@@ -17,7 +17,7 @@ def get_grade(mark):
     else:
         return "NG"
 with open("marks.csv", "r", newline="") as file:
-    reader = csv.DictReader(file)
+    reader = csv.DictReader(file)  
     passed = 0
     total_students = 0
     for row in reader:

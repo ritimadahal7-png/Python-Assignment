@@ -1,31 +1,24 @@
 
 # Inflation and GDP Growth Calculator
 
-# 1. Future price using a loop
 def future_price(price, rate, years):
     for i in range(years):
         price = price + (price * rate / 100)
     return price
 
-
-# 2. Future price using recursion
 def future_price_rec(price, rate, years):
 
     # Base case
     if years == 0:
         return price
 
-    # Recursive call
     return future_price_rec(price * (1 + rate / 100), rate, years - 1)
 
 
-# 3. Calculate percentage growth
 def growth_rate(old, new):
     growth = ((new - old) / old) * 100
     return growth
 
-
-# Momo price calculation
 price = 150
 rate = 6.5
 years = 5
@@ -36,8 +29,6 @@ recursive_price = future_price_rec(price, rate, years)
 print("Future price using loop:", round(loop_price, 2))
 print("Future price using recursion:", round(recursive_price, 2))
 
-
-# GDP and inflation data
 gdp = {
     2021: 36.9,
     2022: 39.5,
@@ -53,7 +44,6 @@ inflation = {
 
 print("\nYear   GDP Growth   Inflation   Real Growth")
 
-# Calculate GDP growth and real growth
 for year in range(2022, 2025):
 
     old_gdp = gdp[year - 1]
